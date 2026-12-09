@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">José Pérez — desarrollo de software</title>
+  <desc id="desc">Cabecera oscura con un mapa abstracto y un marcador coral.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset="1" stop-color="#182c43"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#55d6c2" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#line)" stroke-width="2">
+    <path d="M620 30c120 35 65 88 164 93s120-48 233-10 97 120 175 130"/>
+    <path d="M595 4c120 35 68 112 176 120s133-52 237-8 101 127 192 137"/>
+    <path d="M666-12c78 53 73 123 161 143s139-39 225 7 76 129 157 158"/>
+    <path d="M744 14c35 60 51 115 131 140s119-10 192 32 56 94 118 121"/>
+    <path d="M620 265c70-55 119-44 172-92s101-95 181-91 128 58 205 41"/>
+    <path d="M635 298c78-62 115-41 179-87s99-77 176-73 122 57 188 42"/>
+    <path d="M844 300c33-52 94-67 138-103s70-50 128-41 87 36 105 63"/>
+    <path d="M1008 0c-31 45-17 84 19 107s75 24 99 60 20 85-1 133"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".08">
+    <path d="M640 0v300M720 0v300M800 0v300M880 0v300M960 0v300M1040 0v300M1120 0v300"/>
+    <path d="M600 60h600M600 120h600M600 180h600M600 240h600"/>
+  </g>
+  <text x="72" y="78" fill="#8be9d2" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">PERFIL · GITHUB</text>
+  <text x="68" y="158" fill="#f4f7fb" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700">José Pérez</text>
+  <text x="72" y="204" fill="#c4d2e0" font-family="Segoe UI,Arial,sans-serif" font-size="22">Desarrollo · interfaces · IA local</text>
+  <path d="M1043 101c-34 0-61 27-61 61 0 46 61 104 61 104s61-58 61-104c0-34-27-61-61-61z" fill="#ff8066"/>
+  <circle cx="1043" cy="162" r="20" fill="#fff1ec"/>
+  <circle cx="1043" cy="162" r="9" fill="#ff8066"/>
+</svg>
