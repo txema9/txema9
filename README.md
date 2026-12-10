@@ -1,32 +1,19 @@
-<div align="center">
-  <img src="./profile-hero.svg" alt="José Pérez — desarrollo de software" width="100%" />
-  <p><strong>Python · Inteligencia artificial · Nube</strong></p>
-  <p>Creo soluciones de software para problemas reales: aplicaciones locales, interfaces sencillas e inteligencia artificial aplicada.</p>
-</div>
+<a href="https://txema9.github.io">
+  <img src="./banner.png" alt="José Pérez. Red neuronal que conecta mis tecnologías (Python, Java, SQL, AWS, Ollama, JavaScript, MCP) con mis proyectos." width="100%" />
+</a>
 
----
+Desarrollador. Construyo con IA y cloud. Disponible desde marzo de 2027, en Cantabria o en remoto.
 
-## Proyectos destacados
+**[txema9.github.io](https://txema9.github.io)** · [LinkedIn](https://www.linkedin.com/in/jose-perez-herrera/) · [joseperezherrera.dev@gmail.com](mailto:joseperezherrera.dev@gmail.com)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/txema9/brisapp">BRISAPP</a></h3>
-      <p>Prototipo de una aplicación móvil para explorar zonas de Santander desde un mapa y una interfaz pensada para el móvil.</p>
-      <sub>HTML · CSS · JavaScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/txema9/Contexto-Cero">Contexto Cero</a></h3>
-      <p>Aplicación local para consultar apuntes Markdown con generación aumentada por recuperación, Ollama y Python.</p>
-      <sub>Python · Streamlit · SQLite · Ollama</sub>
-    </td>
-  </tr>
-</table>
+## Proyectos
 
-## Enfoque
+| | |
+|---|---|
+| **[Contexto Cero](https://github.com/txema9/Contexto-Cero)** | Pregunta a tus apuntes en Markdown con RAG y un modelo local en Ollama, sin enviar nada a la nube. `Python` `Streamlit` `SQLite` `Ollama` |
+| **[PaperTrail](https://github.com/txema9/PaperTrail)** | Analiza los metadatos de documentos y los clasifica. Siguiente fase: serverless en AWS. `Python` `AWS` |
+| **[BRISA](https://github.com/txema9/brisapp)** | Prototipo móvil del Hackathon EdInt de Santander: explora zonas de la ciudad en un mapa. `HTML` `CSS` `JavaScript` |
 
-Me interesa diseñar y construir software útil, cuidar la experiencia de uso y explorar cómo aplicar inteligencia artificial local y servicios en la nube.
+## Ahora mismo
 
-<div align="center">
-  <sub>Aprender · construir · mejorar</sub>
-</div>
+Llevando PaperTrail a AWS: subir un documento a S3 y que una Lambda lo clasifique sola.
