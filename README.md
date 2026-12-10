@@ -1,10 +1,10 @@
-<a href="https://txema9.github.io">
+<a href="https://joseperezherrera.dev">
   <img src="./banner.png" alt="José Pérez. Red neuronal que conecta mis tecnologías (Python, Java, SQL, AWS, Ollama, JavaScript, MCP) con mis proyectos." width="100%" />
 </a>
 
 Desarrollador. Construyo con IA y cloud. Disponible desde marzo de 2027, en Cantabria o en remoto.
 
-**[txema9.github.io](https://txema9.github.io)** · [LinkedIn](https://www.linkedin.com/in/jose-perez-herrera/) · [joseperezherrera.dev@gmail.com](mailto:joseperezherrera.dev@gmail.com)
+**[joseperezherrera.dev](https://joseperezherrera.dev)** · [LinkedIn](https://www.linkedin.com/in/jose-perez-herrera/) · [joseperezherrera.dev@gmail.com](mailto:joseperezherrera.dev@gmail.com)
 
 ## Proyectos
 
